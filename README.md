@@ -6,7 +6,7 @@ UX design portfolio for Juanita Asenso.
 - **Tech Needs Her**: a home base for women in technology at the University of Maryland ([live site](https://jasenso-pixel.github.io/Tech-Needs-Her-/))
 - **Type2Track**: carb-first food logging for people managing Type 2 diabetes ([live prototype](https://jasenso-pixel.github.io/Type2Track/))
 
-[LinkedIn](https://www.linkedin.com/in/juanita-asenso-031828303/)
+[LinkedIn](https://www.linkedin.com/in/juanita-a-031828303/)
 
 ## Pages
 
