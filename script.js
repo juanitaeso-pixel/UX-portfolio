@@ -145,8 +145,8 @@ contactModal.innerHTML = `
     <h2 id="contactTitle">Say <em>hello</em></h2>
     <p class="book-soon">Open to internships, projects and collaborations ♡</p>
     <div class="book-actions">
-      <a href="mailto:asensojulia@gmail.com" class="pill-btn">Email me</a>
-      <a href="https://www.linkedin.com/in/juanita-asenso-031828303/" target="_blank" rel="noopener" class="link-arrow">LinkedIn <span>→</span></a>
+      <a href="mailto:nitaasenso@gmail.com" class="pill-btn">Email me</a>
+      <a href="https://www.linkedin.com/in/juanita-a-031828303/" target="_blank" rel="noopener" class="link-arrow">LinkedIn <span>→</span></a>
     </div>
   </div>`;
 document.body.appendChild(contactModal);
